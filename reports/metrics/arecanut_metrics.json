@@ -1,0 +1,278 @@
+{
+  "crop": "arecanut",
+  "display_name": "Arecanut",
+  "backbone": "mobilenet_v3_large",
+  "test_count": 124,
+  "val_count": 126,
+  "test_accuracy": 1.0,
+  "macro_precision": 1.0,
+  "macro_recall": 1.0,
+  "macro_f1": 1.0,
+  "all_classes_meet_85_recall_target": true,
+  "per_class": {
+    "bud_borer": {
+      "display_label": "Bud Borer / Bud Rot Damage",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 15,
+      "meets_85_recall_target": true
+    },
+    "healthy_foot": {
+      "display_label": "Healthy Foot (Root Base)",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 7,
+      "meets_85_recall_target": true
+    },
+    "healthy_leaf": {
+      "display_label": "Healthy Leaf",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 15,
+      "meets_85_recall_target": true
+    },
+    "healthy_nut": {
+      "display_label": "Healthy Nut",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 14,
+      "meets_85_recall_target": true
+    },
+    "healthy_trunk": {
+      "display_label": "Healthy Trunk",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 14,
+      "meets_85_recall_target": true
+    },
+    "mahali_koleroga": {
+      "display_label": "Mahali Koleroga (Fruit Rot)",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 15,
+      "meets_85_recall_target": true
+    },
+    "stem_bleeding": {
+      "display_label": "Stem Bleeding",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 15,
+      "meets_85_recall_target": true
+    },
+    "stem_cracking": {
+      "display_label": "Stem Cracking (Sun-Scorch)",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 14,
+      "meets_85_recall_target": true
+    },
+    "yellow_leaf_disease": {
+      "display_label": "Yellow Leaf Disease (YLD)",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 15,
+      "meets_85_recall_target": true
+    }
+  },
+  "confusion_matrix": [
+    [
+      15,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      7,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      15,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      14,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      14,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      15,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      15,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      14,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      15
+    ]
+  ],
+  "classes": [
+    "bud_borer",
+    "healthy_foot",
+    "healthy_leaf",
+    "healthy_nut",
+    "healthy_trunk",
+    "mahali_koleroga",
+    "stem_bleeding",
+    "stem_cracking",
+    "yellow_leaf_disease"
+  ],
+  "tuned_threshold": 0.7,
+  "validation_threshold_sweep": [
+    {
+      "threshold": 0.5,
+      "coverage": 0.9921,
+      "selective_accuracy": 1.0,
+      "rejected_count": 1
+    },
+    {
+      "threshold": 0.55,
+      "coverage": 0.9921,
+      "selective_accuracy": 1.0,
+      "rejected_count": 1
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.9921,
+      "selective_accuracy": 1.0,
+      "rejected_count": 1
+    },
+    {
+      "threshold": 0.65,
+      "coverage": 0.9841,
+      "selective_accuracy": 1.0,
+      "rejected_count": 2
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.9841,
+      "selective_accuracy": 1.0,
+      "rejected_count": 2
+    },
+    {
+      "threshold": 0.75,
+      "coverage": 0.9841,
+      "selective_accuracy": 1.0,
+      "rejected_count": 2
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.9762,
+      "selective_accuracy": 1.0,
+      "rejected_count": 3
+    },
+    {
+      "threshold": 0.85,
+      "coverage": 0.9524,
+      "selective_accuracy": 1.0,
+      "rejected_count": 6
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.8889,
+      "selective_accuracy": 1.0,
+      "rejected_count": 14
+    },
+    {
+      "threshold": 0.95,
+      "coverage": 0.6905,
+      "selective_accuracy": 1.0,
+      "rejected_count": 39
+    }
+  ],
+  "test_selective_at_0_70": {
+    "threshold": 0.7,
+    "coverage": 0.9919,
+    "accepted_count": 123,
+    "abstained_count": 1,
+    "selective_accuracy": 1.0
+  },
+  "test_selective_at_tuned": {
+    "threshold": 0.7,
+    "coverage": 0.9919,
+    "accepted_count": 123,
+    "abstained_count": 1,
+    "selective_accuracy": 1.0
+  },
+  "latency": {
+    "onnx_cpu_ms_median": 3.09
+  }
+}

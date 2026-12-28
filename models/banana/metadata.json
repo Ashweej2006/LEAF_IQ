@@ -1,0 +1,69 @@
+{
+  "crop": "banana",
+  "display_name": "Banana",
+  "dataset_source": "Banana and Banana Leaf Dataset (Hugging Face AgML mirror: InriaXagriscienceFM/banana_and_banana_leaf_for_class_classification)",
+  "backbone": "mobilenet_v3_large",
+  "img_size": 224,
+  "classes": [
+    "healthy",
+    "panama_disease",
+    "sigatoka"
+  ],
+  "display_labels": {
+    "healthy": "Healthy",
+    "panama_disease": "Panama Disease (Fusarium Wilt)",
+    "sigatoka": "Sigatoka Leaf Spot"
+  },
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "confidence_threshold": 0.6,
+  "onnx_available": true,
+  "best_epoch": 11,
+  "best_val_macro_recall": 0.8631,
+  "best_val_loss": 0.3806,
+  "train_time_seconds": 234.4,
+  "train_count": 734,
+  "val_count": 159,
+  "test_count": 158,
+  "test_accuracy": 0.9557,
+  "macro_precision": 0.7745,
+  "macro_recall": 0.8105,
+  "per_class_metrics": {
+    "healthy": {
+      "display_label": "Healthy",
+      "precision": 1.0,
+      "recall": 0.9852,
+      "f1": 0.9925,
+      "support": 135,
+      "meets_85_recall_target": true
+    },
+    "panama_disease": {
+      "display_label": "Panama Disease (Fusarium Wilt)",
+      "precision": 0.5,
+      "recall": 0.5714,
+      "f1": 0.5333,
+      "support": 7,
+      "meets_85_recall_target": false
+    },
+    "sigatoka": {
+      "display_label": "Sigatoka Leaf Spot",
+      "precision": 0.8235,
+      "recall": 0.875,
+      "f1": 0.8485,
+      "support": 16,
+      "meets_85_recall_target": true
+    }
+  },
+  "all_classes_meet_85_recall_target": false,
+  "latency": {
+    "onnx_cpu_ms_median": 4.54
+  }
+}

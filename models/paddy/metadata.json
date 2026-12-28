@@ -1,0 +1,79 @@
+{
+  "crop": "paddy",
+  "display_name": "Paddy (Rice)",
+  "dataset_source": "Paddy Doctor (Hugging Face mirror: anthony2261/paddy-disease-classification)",
+  "backbone": "mobilenet_v3_large",
+  "img_size": 224,
+  "classes": [
+    "bacterial_leaf_blight",
+    "blast",
+    "brown_spot",
+    "healthy"
+  ],
+  "display_labels": {
+    "bacterial_leaf_blight": "Bacterial Leaf Blight",
+    "blast": "Blast",
+    "brown_spot": "Brown Spot",
+    "healthy": "Healthy"
+  },
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "confidence_threshold": 0.7,
+  "onnx_available": true,
+  "best_epoch": 14,
+  "best_val_macro_recall": 0.9582,
+  "best_val_loss": 0.2016,
+  "train_time_seconds": 1006.3,
+  "train_count": 3257,
+  "val_count": 700,
+  "test_count": 700,
+  "test_accuracy": 0.9529,
+  "macro_precision": 0.9329,
+  "macro_recall": 0.9458,
+  "per_class_metrics": {
+    "bacterial_leaf_blight": {
+      "display_label": "Bacterial Leaf Blight",
+      "precision": 0.8533,
+      "recall": 0.9412,
+      "f1": 0.8951,
+      "support": 68,
+      "meets_85_recall_target": true
+    },
+    "blast": {
+      "display_label": "Blast",
+      "precision": 0.9669,
+      "recall": 0.959,
+      "f1": 0.963,
+      "support": 244,
+      "meets_85_recall_target": true
+    },
+    "brown_spot": {
+      "display_label": "Brown Spot",
+      "precision": 0.9313,
+      "recall": 0.9104,
+      "f1": 0.9208,
+      "support": 134,
+      "meets_85_recall_target": true
+    },
+    "healthy": {
+      "display_label": "Healthy",
+      "precision": 0.9802,
+      "recall": 0.9724,
+      "f1": 0.9763,
+      "support": 254,
+      "meets_85_recall_target": true
+    }
+  },
+  "all_classes_meet_85_recall_target": true,
+  "latency": {
+    "onnx_cpu_ms_median": 3.55
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "crop": "arecanut",
+  "display_name": "Arecanut",
+  "dataset_source": "Arecanut Plant Disease Dataset (9-class Karnataka dataset: tejpaviraj/arecanut mirror via Hugging Face AgML: InriaXagriscienceFM/areca_catechu_arecanut_plant_disease_unlabeled)",
+  "hf_repo": "InriaXagriscienceFM/areca_catechu_arecanut_plant_disease_unlabeled",
+  "chosen_classes": [
+    "bud_borer",
+    "healthy_foot",
+    "healthy_leaf",
+    "healthy_nut",
+    "healthy_trunk",
+    "mahali_koleroga",
+    "stem_bleeding",
+    "stem_cracking",
+    "yellow_leaf_disease"
+  ],
+  "raw_counts_all_classes": {
+    "healthy_nut": 122,
+    "yellow_leaf_disease": 122,
+    "bud_borer": 120,
+    "healthy_foot": 120,
+    "healthy_leaf": 120,
+    "healthy_trunk": 120,
+    "mahali_koleroga": 120,
+    "stem_bleeding": 120,
+    "stem_cracking": 119
+  },
+  "kept_before_dedup": {
+    "bud_borer": 120,
+    "healthy_foot": 120,
+    "healthy_leaf": 120,
+    "healthy_nut": 122,
+    "healthy_trunk": 120,
+    "mahali_koleroga": 120,
+    "stem_cracking": 119,
+    "stem_bleeding": 120,
+    "yellow_leaf_disease": 122
+  },
+  "rejected_quality": {},
+  "removed_duplicates": 261,
+  "removed_cross_class_collisions": 0,
+  "total_clean_images": 822,
+  "num_near_duplicate_groups": 785,
+  "split_counts": {
+    "train": {
+      "bud_borer": 67,
+      "healthy_foot": 33,
+      "healthy_leaf": 68,
+      "healthy_nut": 66,
+      "healthy_trunk": 66,
+      "mahali_koleroga": 67,
+      "stem_bleeding": 69,
+      "stem_cracking": 66,
+      "yellow_leaf_disease": 70
+    },
+    "val": {
+      "bud_borer": 15,
+      "healthy_foot": 7,
+      "healthy_leaf": 15,
+      "healthy_nut": 14,
+      "healthy_trunk": 15,
+      "mahali_koleroga": 15,
+      "stem_bleeding": 15,
+      "stem_cracking": 14,
+      "yellow_leaf_disease": 16
+    },
+    "test": {
+      "bud_borer": 15,
+      "healthy_foot": 7,
+      "healthy_leaf": 15,
+      "healthy_nut": 14,
+      "healthy_trunk": 14,
+      "mahali_koleroga": 15,
+      "stem_bleeding": 15,
+      "stem_cracking": 14,
+      "yellow_leaf_disease": 15
+    }
+  },
+  "blur_threshold_laplacian": 25.0,
+  "min_dim": 96,
+  "save_max_dim": 320,
+  "seed": 42
+}

@@ -1,0 +1,158 @@
+{
+  "crop": "paddy",
+  "display_name": "Paddy (Rice)",
+  "backbone": "mobilenet_v3_large",
+  "test_count": 700,
+  "val_count": 700,
+  "test_accuracy": 0.9529,
+  "macro_precision": 0.9329,
+  "macro_recall": 0.9458,
+  "macro_f1": 0.9388,
+  "all_classes_meet_85_recall_target": true,
+  "per_class": {
+    "bacterial_leaf_blight": {
+      "display_label": "Bacterial Leaf Blight",
+      "precision": 0.8533,
+      "recall": 0.9412,
+      "f1": 0.8951,
+      "support": 68,
+      "meets_85_recall_target": true
+    },
+    "blast": {
+      "display_label": "Blast",
+      "precision": 0.9669,
+      "recall": 0.959,
+      "f1": 0.963,
+      "support": 244,
+      "meets_85_recall_target": true
+    },
+    "brown_spot": {
+      "display_label": "Brown Spot",
+      "precision": 0.9313,
+      "recall": 0.9104,
+      "f1": 0.9208,
+      "support": 134,
+      "meets_85_recall_target": true
+    },
+    "healthy": {
+      "display_label": "Healthy",
+      "precision": 0.9802,
+      "recall": 0.9724,
+      "f1": 0.9763,
+      "support": 254,
+      "meets_85_recall_target": true
+    }
+  },
+  "confusion_matrix": [
+    [
+      64,
+      0,
+      4,
+      0
+    ],
+    [
+      4,
+      234,
+      2,
+      4
+    ],
+    [
+      5,
+      6,
+      122,
+      1
+    ],
+    [
+      2,
+      2,
+      3,
+      247
+    ]
+  ],
+  "classes": [
+    "bacterial_leaf_blight",
+    "blast",
+    "brown_spot",
+    "healthy"
+  ],
+  "tuned_threshold": 0.7,
+  "validation_threshold_sweep": [
+    {
+      "threshold": 0.5,
+      "coverage": 0.9657,
+      "selective_accuracy": 0.9719,
+      "rejected_count": 24
+    },
+    {
+      "threshold": 0.55,
+      "coverage": 0.95,
+      "selective_accuracy": 0.9789,
+      "rejected_count": 35
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.9229,
+      "selective_accuracy": 0.983,
+      "rejected_count": 54
+    },
+    {
+      "threshold": 0.65,
+      "coverage": 0.8929,
+      "selective_accuracy": 0.9888,
+      "rejected_count": 75
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.8529,
+      "selective_accuracy": 0.9933,
+      "rejected_count": 103
+    },
+    {
+      "threshold": 0.75,
+      "coverage": 0.8129,
+      "selective_accuracy": 0.993,
+      "rejected_count": 131
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.7657,
+      "selective_accuracy": 0.9925,
+      "rejected_count": 164
+    },
+    {
+      "threshold": 0.85,
+      "coverage": 0.6886,
+      "selective_accuracy": 0.9959,
+      "rejected_count": 218
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.5557,
+      "selective_accuracy": 0.9974,
+      "rejected_count": 311
+    },
+    {
+      "threshold": 0.95,
+      "coverage": 0.33,
+      "selective_accuracy": 1.0,
+      "rejected_count": 469
+    }
+  ],
+  "test_selective_at_0_70": {
+    "threshold": 0.7,
+    "coverage": 0.8686,
+    "accepted_count": 608,
+    "abstained_count": 92,
+    "selective_accuracy": 0.9868
+  },
+  "test_selective_at_tuned": {
+    "threshold": 0.7,
+    "coverage": 0.8686,
+    "accepted_count": 608,
+    "abstained_count": 92,
+    "selective_accuracy": 0.9868
+  },
+  "latency": {
+    "onnx_cpu_ms_median": 3.55
+  }
+}

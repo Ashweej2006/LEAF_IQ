@@ -1,0 +1,59 @@
+{
+  "crop": "coconut",
+  "display_name": "Coconut",
+  "dataset_source": "Coconut Tree Disease Dataset (Patil et al. / Mendeley 10.17632/gh56wbsnj5.1 via Hugging Face AgML mirror: Project-AgML/coconut_tree_disease_classification)",
+  "hf_repo": "Project-AgML/coconut_tree_disease_classification",
+  "chosen_classes": [
+    "bud_root_dropping",
+    "bud_rot",
+    "gray_leaf_spot",
+    "leaf_rot",
+    "stem_bleeding"
+  ],
+  "raw_counts_all_classes": {
+    "Gray_Leaf_Spot": 2135,
+    "Leaf_Rot": 1673,
+    "Stem_Bleeding": 1006,
+    "Bud_Root_Dropping": 514,
+    "Bud_Rot": 470
+  },
+  "kept_before_dedup": {
+    "bud_root_dropping": 514,
+    "bud_rot": 470,
+    "leaf_rot": 1673,
+    "stem_bleeding": 1006,
+    "gray_leaf_spot": 2135
+  },
+  "rejected_quality": {},
+  "removed_duplicates": 858,
+  "removed_cross_class_collisions": 30,
+  "total_clean_images": 4880,
+  "num_near_duplicate_groups": 3061,
+  "split_counts": {
+    "train": {
+      "bud_root_dropping": 248,
+      "bud_rot": 299,
+      "gray_leaf_spot": 1335,
+      "leaf_rot": 969,
+      "stem_bleeding": 562
+    },
+    "val": {
+      "bud_root_dropping": 54,
+      "bud_rot": 64,
+      "gray_leaf_spot": 287,
+      "leaf_rot": 208,
+      "stem_bleeding": 121
+    },
+    "test": {
+      "bud_root_dropping": 54,
+      "bud_rot": 64,
+      "gray_leaf_spot": 286,
+      "leaf_rot": 208,
+      "stem_bleeding": 121
+    }
+  },
+  "blur_threshold_laplacian": 25.0,
+  "min_dim": 96,
+  "save_max_dim": 320,
+  "seed": 42
+}

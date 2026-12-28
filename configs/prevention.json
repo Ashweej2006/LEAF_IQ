@@ -1,0 +1,537 @@
+{
+  "_meta": {
+    "description": "Fixed, source-cited disease prevention and management guidance for Coastal Crop Disease Detection (LEAF_IQ). No text in this file is dynamically generated at inference time.",
+    "disclaimer": "This app is a support tool and does not replace an agriculture officer. Always confirm chemical treatments, local resistance recommendations, and dosages with your local Krishi Vigyan Kendra (KVK) or state agriculture officer before spraying."
+  },
+  "uncertain": {
+    "title": "Not sure, consult an expert",
+    "summary": "The model's confidence is below the validated threshold. The photo may be blurry, poorly lit, taken from too far away, show an unlisted disease/pest, or be a different crop.",
+    "steps": [
+      "Retake the photo in bright natural daylight with a single leaf filling most of the frame and the camera held steady.",
+      "Double-check that the correct crop is selected before uploading.",
+      "If symptoms persist or spread across the field, consult your local agriculture officer or Krishi Vigyan Kendra (KVK) for an accurate field diagnosis."
+    ],
+    "sources": [
+      "LEAF_IQ PRD safety rule (confidence-threshold fallback)"
+    ]
+  },
+  "paddy": {
+    "healthy": {
+      "title": "Healthy Paddy Leaf",
+      "pathogen": "None detected",
+      "steps": [
+        "Continue routine weekly field scouting, especially during humid or cloudy weather.",
+        "Use certified disease-free seed and maintain balanced NPK fertilization (avoid excessive nitrogen).",
+        "Keep bunds clean and free of alternate weed hosts, and maintain proper field drainage."
+      ],
+      "sources": [
+        "ICAR-National Rice Research Institute (NRRI) — icar-crri.in",
+        "TNAU Agritech Portal (Crop Protection: Rice) — tnau.ac.in"
+      ]
+    },
+    "blast": {
+      "title": "Rice Blast",
+      "pathogen": "Pyricularia oryzae (Fungal)",
+      "steps": [
+        "Preventive & Cultural: Grow locally recommended blast-resistant varieties. Avoid excessive or late-stage nitrogen; apply nitrogen in split doses with adequate potassium.",
+        "Seed Treatment: Treat seeds with Trichoderma viride (10 g/kg seed) or Pseudomonas fluorescens / Bacillus subtilis (10 g/kg seed), or use hot-water seed treatment at 53-54 °C for 10-12 minutes.",
+        "Bio-Control Option: Spray Bacillus subtilis talc formulation at 0.5% during tillering (45, 55, and 65 days after transplanting) or boiled wild Tulsi leaf extract (2 ml/L).",
+        "Chemical Control (if symptoms appear, confirm with local agriculture officer): Spray Tricyclazole 75% WP @ 0.6 g/L, or Tebuconazole 50% + Trifloxystrobin 25% WG @ 0.4 g/L, or Edifenphos 50% EC @ 2 ml/L of water."
+      ],
+      "sources": [
+        "ICAR-National Rice Research Institute (NRRI) — icar-crri.in",
+        "TNAU Agritech Portal (Rice Blast Management) — tnau.ac.in",
+        "AICRIP (All India Coordinated Rice Improvement Project) — aicrip-intranet.in"
+      ]
+    },
+    "bacterial_leaf_blight": {
+      "title": "Bacterial Leaf Blight (BLB)",
+      "pathogen": "Xanthomonas oryzae pv. oryzae (Bacterial)",
+      "steps": [
+        "Preventive & Cultural: Do not clip seedling leaf tips during transplanting, as wounds let bacteria enter.",
+        "Water & Field Hygiene: Drain the field temporarily when BLB appears (avoid continuous stagnant deep water). Clear weed hosts and previous rice stubbles.",
+        "Fertilizer Management: Avoid excessive nitrogenous fertilizers during outbreaks.",
+        "Botanical Option: Spray neem oil @ 3% or Neem Seed Kernel Extract (NSKE) @ 5%.",
+        "Chemical Control (at early lesions, confirm with local agriculture officer): Spray a mixture of Copper Oxychloride @ 1 g/L + Streptocycline / Plantomycin @ 1 g/L of water."
+      ],
+      "sources": [
+        "ICAR-National Rice Research Institute (NRRI) — icar-crri.in",
+        "TNAU Agritech Portal (Bacterial Leaf Blight Management) — tnau.ac.in"
+      ]
+    },
+    "brown_spot": {
+      "title": "Brown Spot",
+      "pathogen": "Bipolaris oryzae / Helminthosporium oryzae (Fungal)",
+      "steps": [
+        "Soil Health & Nutrition: Brown spot is strongly linked to nutrient-deficient soils. Apply organic manure/compost and recommended doses of potassium (K) to strengthen leaf tissue.",
+        "Seed Treatment: Treat seeds with Pseudomonas fluorescens or Trichoderma formulations (10 g/kg seed), or recommended Carbendazim + Mancozeb seed treatment.",
+        "Chemical Control (upon appearance, confirm with local agriculture officer): Spray Propiconazole 25% EC @ 1 ml/L, or Carbendazim 50% WP / Mancozeb 75% WP @ 2 g/L, or Carbendazim 64% + Mancozeb 8% 75 WP @ 1.5 g/L of water."
+      ],
+      "sources": [
+        "ICAR-National Rice Research Institute (NRRI) — icar-crri.in",
+        "TNAU Agritech Portal (Rice Brown Spot Management) — tnau.ac.in",
+        "AICRIP — aicrip-intranet.in"
+      ]
+    }
+  },
+  "banana": {
+    "healthy": {
+      "title": "Healthy Banana Leaf",
+      "pathogen": "None detected",
+      "steps": [
+        "Use certified disease-free suckers or tissue-cultured planting material.",
+        "Maintain proper plant spacing, weed-free fields, and good drainage to reduce humid microclimates.",
+        "Remove dried older leaves regularly and inspect the plantation weekly for early leaf spots or wilting."
+      ],
+      "sources": [
+        "ICAR-National Research Centre for Banana (NRCB) — nrcb.org.in",
+        "TNAU Agritech Portal (Banana Cultivation) — tnau.ac.in"
+      ]
+    },
+    "sigatoka": {
+      "title": "Sigatoka Leaf Spot",
+      "pathogen": "Mycosphaerella musicola / M. fijiensis (Fungal)",
+      "steps": [
+        "Field Sanitation: Regularly prune and destroy older, heavily spotted or dried leaves to reduce fungal spore load in the canopy.",
+        "Spacing & Drainage: Maintain recommended plant-to-plant spacing for air circulation, keep fields weed-free, and clear drainage channels to lower humidity.",
+        "Nutrition: Apply balanced fertilizer; avoid excess nitrogen that creates soft, vulnerable foliage.",
+        "Chemical Control (confirm with local agriculture officer): When spots first appear, alternate systemic and contact fungicides every 10-15 days in rainy/humid weather — Propiconazole 25% EC @ 1.0 ml/L (with sticker/mineral oil), Carbendazim 50% WP @ 1.0 g/L, Azoxystrobin 18.2% + Difenoconazole 11.4% SC @ 1.0 ml/L, or Mancozeb 75% WP @ 2.5 g/L. Observe the pre-harvest interval (PHI)."
+      ],
+      "sources": [
+        "TNAU Agritech Portal (Banana Sigatoka Management) — tnau.ac.in",
+        "National Horticulture Board (NHB) — nhb.gov.in"
+      ]
+    },
+    "panama_disease": {
+      "title": "Panama Disease (Fusarium Wilt)",
+      "pathogen": "Fusarium oxysporum f. sp. cubense (Soil-borne Fungal)",
+      "steps": [
+        "Preventive & Biosecurity: Use certified disease-free suckers or tissue-cultured plants and tolerant/resistant varieties where available. Clean tools, machinery, and footwear between fields to avoid moving infected soil.",
+        "Paring & Disinfection: Before planting, trim roots and the outer corm layer (paring) and soak clean suckers in Carbendazim solution (10 g per 10 L water) for 30 minutes.",
+        "Cultural Management: Rotate banana with paddy (flooded rice) to reduce soil-borne inoculum, avoid waterlogging, and maintain proper drainage.",
+        "Containment: Carefully uproot, chop, and burn heavily infected plants. Do not dump debris in irrigation channels. Apply quick lime around the affected pit.",
+        "Bio-Control: Apply Trichoderma viride (e.g., NRCB-1 strain) or Pseudomonas fluorescens mixed with farmyard manure and neem cake into the soil.",
+        "Chemical Drench (confirm with local agriculture officer): Soil drenching around the pseudostem base with Carbendazim 0.1% at bimonthly intervals starting ~5 months after planting."
+      ],
+      "sources": [
+        "ICAR-National Research Centre for Banana (NRCB) — nrcb.org.in",
+        "TNAU Agritech Portal (Banana Fusarium Wilt Management) — tnau.ac.in",
+        "National Horticulture Board (NHB) — nhb.gov.in"
+      ]
+    }
+  },
+  "brinjal": {
+    "healthy": {
+      "title": "Healthy Brinjal Leaf",
+      "pathogen": "None detected",
+      "steps": [
+        "Keep fields weed-free and follow crop rotation (avoid repeating tomato, chilli, potato, or brinjal in the same plot).",
+        "Use certified disease-free seed and inspect leaves weekly for early spots, powdery patches, wilting, or sucking insects.",
+        "Maintain proper drainage and balanced nutrition."
+      ],
+      "sources": [
+        "TNAU Agritech Portal (Brinjal Crop Protection) — tnau.ac.in",
+        "ICAR-Indian Institute of Horticultural Research (IIHR) / ICAR guidelines"
+      ]
+    },
+    "bacterial_wilt": {
+      "title": "Bacterial Wilt",
+      "pathogen": "Ralstonia solanacearum (Soil-borne Bacterial)",
+      "steps": [
+        "Resistant Varieties: Grow tolerant/resistant varieties such as Pant Samrat or locally recommended ICAR-IIHR hybrids.",
+        "Crop Rotation: Rotate for 3-4 seasons with non-host crops such as paddy or cruciferous vegetables (e.g., cauliflower). Avoid solanaceous crops (tomato, chilli, potato).",
+        "Soil Amendments: Apply bleaching powder @ 15 kg/ha or neem cake @ 200 kg/ha during land preparation to suppress soil bacteria and root-knot nematodes.",
+        "Sanitation: Promptly uproot and burn completely wilted plants to prevent localized spread."
+      ],
+      "sources": [
+        "TNAU Agritech Portal (Brinjal Bacterial Wilt) — tnau.ac.in",
+        "ICAR-Central Coastal Agricultural Research Institute (CCARI) — ccari.res.in"
+      ]
+    },
+    "bacterial_blight": {
+      "title": "Bacterial Blight",
+      "pathogen": "Xanthomonas / Ralstonia bacterial complex (Bacterial)",
+      "steps": [
+        "Disease-Free Seed: Source seeds from certified disease-free areas and treat seeds with Streptocycline @ 1 g in 40 L of water for 30 minutes before sowing.",
+        "Nursery Hygiene: Avoid raising nurseries continuously in the same plot. Drench nursery beds with Copper Oxychloride @ 2.5 g/L.",
+        "Crop Rotation & Soil Health: Rotate away from solanaceous crops (tomato, potato, chilli, brinjal). Apply neem cake (250 kg/ha) or solarize soil to reduce nematodes.",
+        "Chemical Control (confirm with local agriculture officer): Spray Copper Oxychloride @ 2 g/L or recommended copper + Streptocycline (100-150 ppm) mix when early blight/spot symptoms appear."
+      ],
+      "sources": [
+        "TNAU Agritech Portal (Brinjal Diseases) — tnau.ac.in",
+        "National Horticulture Board (NHB) — nhb.gov.in"
+      ]
+    },
+    "bacterial_leaf_spot": {
+      "title": "Bacterial Leaf Spot",
+      "pathogen": "Xanthomonas spp. (Bacterial)",
+      "steps": [
+        "Seed & Nursery Hygiene: Use certified disease-free seed treated with Streptocycline (1 g in 40 L water for 30 min) and avoid reusing infected nursery beds.",
+        "Crop Rotation: Rotate with non-solanaceous crops (cereals, maize, or crucifers) and destroy infected crop residues after harvest.",
+        "Chemical Control (confirm with local agriculture officer): Spray Copper Oxychloride @ 2 g/L or a copper fungicide + Streptocycline (100-150 ppm) mixture at early appearance of water-soaked spots."
+      ],
+      "sources": [
+        "TNAU Agritech Portal (Brinjal Bacterial Leaf Spot) — tnau.ac.in",
+        "National Horticulture Board (NHB) — nhb.gov.in"
+      ]
+    },
+    "cercospora_leaf_spot": {
+      "title": "Cercospora Leaf Spot",
+      "pathogen": "Cercospora solani-melongenae (Fungal)",
+      "steps": [
+        "Resistant Varieties: Cultivate resistant/tolerant varieties such as Pant Samrat where suitable.",
+        "Field Hygiene: Collect and destroy infected leaves and crop debris after harvest to lower fungal carryover.",
+        "Chemical Control (confirm with local agriculture officer): At initial symptoms, spray Bordeaux mixture (1%), Copper Oxychloride @ 2 g/L, Carbendazim @ 1 g/L (0.1%), or Mancozeb / Chlorothalonil @ 2 g/L of water."
+      ],
+      "sources": [
+        "TNAU Agritech Portal (Brinjal Cercospora Leaf Spot) — tnau.ac.in",
+        "National Horticulture Board (NHB) — nhb.gov.in"
+      ]
+    },
+    "powdery_mildew": {
+      "title": "Powdery Mildew",
+      "pathogen": "Leveillula taurica / Erysiphe cichoracearum (Fungal)",
+      "steps": [
+        "Monitoring: Watch the undersides of older leaves for white powdery patches during dry, warm, humid spells.",
+        "Sulphur-Based Control (confirm with local agriculture officer): Dust or spray Wettable Sulphur (80% WP) @ 3 g/L of water.",
+        "Systemic Control (if persistent, confirm with local agriculture officer): Spray Carbendazim @ 0.5 g/L or locally recommended systemic fungicide at 10-15 day intervals."
+      ],
+      "sources": [
+        "ICAR Recommendations — icar.org.in",
+        "TNAU Agritech Portal (Brinjal Powdery Mildew) — tnau.ac.in"
+      ]
+    },
+    "little_leaf": {
+      "title": "Little Leaf of Brinjal",
+      "pathogen": "Phytoplasma (transmitted by brown leafhoppers)",
+      "steps": [
+        "Roguing: Promptly pull up and destroy infected plants showing tiny clustered leaves to stop them acting as a disease source.",
+        "Weed Control: Clear alternate weed hosts (such as Datura and Vinca rosea) around field borders where phytoplasma and leafhoppers survive.",
+        "Eco-Friendly Vector Control: Apply Neem Seed Kernel Extract (NSKE 5%) or neem oil sprays to suppress sucking leafhopper vectors.",
+        "Chemical Vector Control (confirm with local agriculture officer): Follow locally recommended systemic insecticides against leafhoppers (e.g., Dimethoate 30 EC @ 1 ml/L) and avoid banned/restricted chemicals."
+      ],
+      "sources": [
+        "TNAU Agritech Portal (Brinjal Little Leaf) — tnau.ac.in",
+        "ICAR Integrated Pest & Disease Management guidelines"
+      ]
+    },
+    "mosaic_virus": {
+      "title": "Brinjal Mosaic Virus",
+      "pathogen": "TMV / PVY complex (Viral)",
+      "steps": [
+        "Sanitation & Hygiene: Wash hands thoroughly with soap and water before handling seedlings. Prohibit smoking, chewing, or carrying tobacco products inside nurseries and fields (TMV spreads mechanically).",
+        "Roguing: Regularly inspect the field and promptly uproot and burn/bury stunted or mottled plants to stop secondary spread.",
+        "Weed & Neighbor Control: Clear alternate weed hosts (e.g., Solanum nigrum, Solanum xanthocarpum) around field borders and avoid growing tomato, chilli, or pepper right next to infected plots.",
+        "Vector Control (confirm with local agriculture officer): Control sap-sucking aphid vectors using neem oil or locally recommended systemic insecticides (e.g., Dimethoate @ 2 ml/L)."
+      ],
+      "sources": [
+        "TNAU Agritech Portal (Brinjal Mosaic Virus) — tnau.ac.in"
+      ]
+    }
+  },
+  "coconut": {
+    "bud_rot": {
+      "title": "Coconut Bud Rot",
+      "pathogen": "Phytophthora palmivora (Oomycete)",
+      "steps": [
+        "Preventive & Cultural: Ensure proper garden drainage and avoid overcrowding, especially in young palms during the monsoon.",
+        "Prophylactic Crown Protection: Before the monsoon, spray 1% Bordeaux mixture (300 ml/palm) or place 2 perforated sachets of Chlorothalonil 75 WP (3 g each) in the innermost leaf axils, repeating bi-monthly until December.",
+        "Curative Management (confirm with local agriculture officer): Clean the infected crown by removing rotten spindle leaves and affected tissues. Apply 10% Bordeaux paste or Chlorothalonil solution (3 g in 300 ml water) to cut surfaces and cover with a protective polythene sheet until new growth emerges."
+      ],
+      "sources": [
+        "ICAR-Central Plantation Crops Research Institute (CPCRI) — cpcri.gov.in",
+        "TNAU Agritech Portal (Coconut Bud Rot) — tnau.ac.in"
+      ]
+    },
+    "bud_root_dropping": {
+      "title": "Coconut Bud & Root Dropping (Root/Wilt Complex)",
+      "pathogen": "Phytoplasma / fungal complex & nutrient stress",
+      "steps": [
+        "Integrated Nutrition & Organic Care: Apply recommended balanced NPK fertilizers along with neem cake (5 kg/tree) and farmyard manure to strengthen palm vigour.",
+        "Micronutrient Correction (TNAU protocol): Dissolve 225 g each of Borax, Zinc sulphate, Manganese sulphate, Ferrous sulphate, Copper sulphate, and 10 g Ammonium molybdate in 10 L water and pour into the palm basin (1.5 m radius) where deficiency is confirmed.",
+        "Field Hygiene & Consultation: Improve drainage, remove severely declined palms where advised, and consult your local ICAR-CPCRI / KVK officer for region-specific root-wilt management."
+      ],
+      "sources": [
+        "ICAR-Central Plantation Crops Research Institute (CPCRI) — cpcri.gov.in",
+        "TNAU Agritech Portal (Coconut Management) — tnau.ac.in"
+      ]
+    },
+    "gray_leaf_spot": {
+      "title": "Coconut Gray Leaf Spot / Leaf Blight",
+      "pathogen": "Fungal leaf-spot / blight complex",
+      "steps": [
+        "Field Hygiene: Cut and burn heavily infected, dried older leaves and leaflets to lower fungal spore buildup.",
+        "Balanced Nutrition: Maintain integrated nutrient management (adequate potassium and organic manures) to improve palm resistance.",
+        "Targeted Treatment (confirm with local agriculture officer): Apply recommended fungicide (e.g., Hexaconazole 2 ml in 300 ml water) or biocontrol formulations (Pseudomonas fluorescens or Bacillus subtilis @ 50 g in 500 ml water) around the base of the spindle leaf when blight/rot spreads."
+      ],
+      "sources": [
+        "ICAR-Central Plantation Crops Research Institute (CPCRI) — cpcri.gov.in"
+      ]
+    },
+    "leaf_rot": {
+      "title": "Coconut Leaf Rot",
+      "pathogen": "Colletotrichum gloeosporioides / Exserohilum rostratum / Fusarium solani (Fungal complex)",
+      "steps": [
+        "Sanitation: Cut and burn severely infected spindle and leaflet portions before applying treatments.",
+        "Bio-Control Option: Pour Pseudomonas fluorescens or Bacillus subtilis (@ 50 g in 500 ml water) well around the base of the spindle leaf.",
+        "Chemical Control (confirm with local agriculture officer): Pour Hexaconazole (2 ml in 300 ml water) around the base of the spindle leaf, and maintain balanced nutrition and good drainage."
+      ],
+      "sources": [
+        "ICAR-Central Plantation Crops Research Institute (CPCRI) — cpcri.gov.in"
+      ]
+    },
+    "stem_bleeding": {
+      "title": "Coconut Stem Bleeding Disease",
+      "pathogen": "Thielaviopsis paradoxa (Fungal)",
+      "steps": [
+        "Prevention: Avoid physical injuries to the trunk, prevent water stagnation during rains, and reduce severe drought stress.",
+        "Wound Cleaning & Sealing: Completely chisel out the bark and soft yellow/black tissues around the bleeding lesion. Seal the cleaned wound with coal tar or Bordeaux paste.",
+        "Bio-Control & Chemical Support (confirm with local agriculture officer): Smear talc formulation of Trichoderma harzianum onto the cleaned lesion (keeping it moist), or apply recommended Tridemorph (Calixin 5%, 5 ml in 100 ml water) / Hexaconazole (2%) root feeding per CPCRI advice."
+      ],
+      "sources": [
+        "ICAR-Central Plantation Crops Research Institute (CPCRI) — cpcri.gov.in",
+        "TNAU Agritech Portal (Coconut Stem Bleeding) — tnau.ac.in"
+      ]
+    }
+  },
+  "black_pepper": {
+    "healthy": {
+      "title": "Healthy Black Pepper Leaf",
+      "pathogen": "None detected",
+      "steps": [
+        "Source disease-free rooted cuttings from certified nurseries raised in solarized or fumigated soil.",
+        "Regulate shade trees before the monsoon to avoid excessive canopy humidity and maintain clean drainage channels.",
+        "Apply neem cake + Trichoderma / Pseudomonas enriched FYM pre-monsoon and inspect vines weekly for water-soaked spots or yellowing."
+      ],
+      "sources": [
+        "ICAR-Indian Institute of Spices Research (IISR) — spices.res.in",
+        "ICAR-Central Coastal Agricultural Research Institute (CCARI) — ccari.res.in"
+      ]
+    },
+    "quick_wilt": {
+      "title": "Quick Wilt / Foot Rot",
+      "pathogen": "Phytophthora capsici (Oomycete)",
+      "steps": [
+        "Phytosanitation: Remove and burn severely infected vines along with their root systems. Tie up or prune low-hanging runner shoots so they do not touch the soil.",
+        "Drainage & Shade: Ensure proper surface drainage during heavy monsoon rains and regulate shade trees to reduce humidity.",
+        "Bio-Control: Apply 1-2 kg neem cake per vine with Trichoderma viride or Pseudomonas fluorescens (20-50 g/vine) mixed in FYM/compost before/during the monsoon.",
+        "Prophylactic Spray & Drench (confirm with local agriculture officer): Spray foliage and drench soil base with 1% Bordeaux mixture or Potassium phosphonate @ 0.3% (pre-monsoon May-June); swab lower 1 m stem with Bordeaux paste. Metalaxyl-Mancozeb @ 2 g/L may be drenched on active outbreaks."
+      ],
+      "sources": [
+        "ICAR-Indian Institute of Spices Research (IISR) — spices.res.in",
+        "ICAR-CCARI — ccari.res.in",
+        "TNAU Agritech Portal (Black Pepper Quick Wilt) — tnau.ac.in"
+      ]
+    },
+    "slow_wilt": {
+      "title": "Slow Wilt / Slow Decline",
+      "pathogen": "Nematodes (Radopholus similis, Meloidogyne incognita) + soil-borne fungi (Fusarium / Pythium / Rhizoctonia)",
+      "steps": [
+        "Clean Planting Material: Always use healthy, nematode-free runner cuttings raised in solarized or steam-sterilized nursery soil.",
+        "Organic & Bio-Control: Incorporate neem cake (1-2 kg/vine) and Paecilomyces lilacinus around the root zone to suppress nematodes.",
+        "Fungal Drenching (confirm with local agriculture officer): Apply Copper Oxychloride (0.2%) or Potassium phosphonate (0.3%) soil drench pre- and post-monsoon (May-June and Sept-Oct) to manage associated fungal root rot. Follow local regulations on any nematicides."
+      ],
+      "sources": [
+        "ICAR-Indian Institute of Spices Research (IISR) — spices.res.in",
+        "TNAU Agritech Portal (Black Pepper Slow Wilt) — tnau.ac.in",
+        "AICRP on Spices — aicrps.res.in"
+      ]
+    },
+    "brown_spot": {
+      "title": "Brown Spot / Anthracnose",
+      "pathogen": "Colletotrichum gloeosporioides (Fungal)",
+      "steps": [
+        "Cultural Care: Prune heavily shaded branches to improve sunlight and airflow; lower canopy humidity.",
+        "Pre-Planting Cutting Dip: Dip cuttings in Carbendazim + Mancozeb (0.1%) for 30 minutes before planting.",
+        "Foliar Spray (confirm with local agriculture officer): Give protective sprays of 1% Bordeaux mixture or Mancozeb @ 0.2% during new flushes/spikes and heavy monsoon periods."
+      ],
+      "sources": [
+        "ICAR-Indian Institute of Spices Research (IISR) — spices.res.in",
+        "TNAU Agritech Portal (Black Pepper Diseases) — tnau.ac.in",
+        "Spices Board India — indianspices.com"
+      ]
+    },
+    "leaf_blight": {
+      "title": "Black Pepper Leaf Blight",
+      "pathogen": "Phytophthora capsici / Colletotrichum fungal blight complex",
+      "steps": [
+        "Phytosanitation & Airflow: Remove blighted leaves/runners, regulate shade before monsoon, and ensure good surface drainage.",
+        "Preventive Soil Care: Apply neem cake (1-2 kg/vine) with Trichoderma viride or Pseudomonas fluorescens in FYM.",
+        "Chemical Control (confirm with local agriculture officer): Spray 1% Bordeaux mixture or Potassium phosphonate (0.3%) before and during monsoon; for active outbreaks confirm Metalaxyl + Mancozeb (0.125-0.2%) dosing with your KVK."
+      ],
+      "sources": [
+        "ICAR-Indian Institute of Spices Research (IISR) — spices.res.in",
+        "TNAU Agritech Portal (Black Pepper Diseases) — tnau.ac.in"
+      ]
+    },
+    "little_leaf": {
+      "title": "Black Pepper Little Leaf / Stunt",
+      "pathogen": "Nematode / stress / viral complex",
+      "steps": [
+        "Nursery & Root Health: Raise cuttings in solarized soil and apply neem cake (1 kg/vine) or Paecilomyces lilacinus around the root zone.",
+        "Soil & Nutrition Correction: Test soil and correct acidity with agricultural lime or dolomite. Apply balanced NPK plus micronutrients (e.g., IISR Black Pepper Special foliar spray @ 5 g/L).",
+        "Expert Check: Because stunting/little leaf can involve viral complexes, sterilize pruning tools between vines and confirm persistent cases with your local agriculture officer."
+      ],
+      "sources": [
+        "ICAR-Indian Institute of Spices Research (IISR) — spices.res.in",
+        "AICRP on Spices — aicrps.res.in"
+      ]
+    },
+    "pollu_beetle": {
+      "title": "Pollu Beetle Damage",
+      "pathogen": "Longitarsus nigripennis (Insect pest; distinct from fungal pollu disease)",
+      "steps": [
+        "Cultural Care: Regulate shade trees before monsoon and maintain weed-free basins to discourage pest build-up.",
+        "Monitoring: Inspect tender flushes and young berry spikes early in the season for tiny shot-holes and hollowed berries.",
+        "Targeted Control (confirm with local agriculture officer): Follow ICAR-IISR / local KVK recommended pest sprays only when infestation crosses threshold; avoid unnecessary indiscriminate spraying to protect natural predators."
+      ],
+      "sources": [
+        "ICAR-Indian Institute of Spices Research (IISR) — spices.res.in",
+        "TNAU Agritech Portal (Black Pepper) — tnau.ac.in"
+      ]
+    },
+    "thrips": {
+      "title": "Leaf Gall Thrips Damage",
+      "pathogen": "Liothrips karnyi (Sucking insect pest)",
+      "steps": [
+        "Mechanical Control: Regularly scout tender shoots and clip off and destroy heavily galled/distorted leaves.",
+        "Biological Conservation: Avoid indiscriminate spraying to preserve natural predators.",
+        "Chemical Control (if severe, confirm with local agriculture officer): Spray locally recommended systemic insecticides such as Imidacloprid (0.5 ml/L) or Thiamethoxam targeting tender flushes and runner growth."
+      ],
+      "sources": [
+        "ICAR-Indian Institute of Spices Research (IISR) — spices.res.in",
+        "AICRP on Spices — aicrps.res.in"
+      ]
+    },
+    "white_spot": {
+      "title": "White Spot / Sucking Pest Stippling",
+      "pathogen": "Sucking pests (thrips/lace bugs/scale) or surface speckling",
+      "steps": [
+        "Inspection & Pruning: Check leaf undersides closely for sucking insects or scales; remove and destroy heavily affected tender leaves.",
+        "Maintain Vine Vigour: Apply balanced NPK and micronutrients (e.g., IISR Black Pepper Special @ 5 g/L) and regulate shade.",
+        "Pest Control (confirm with local agriculture officer): If pest buildup crosses threshold, use locally recommended systemic/contact insecticides and avoid broad-spectrum overuse."
+      ],
+      "sources": [
+        "ICAR-Indian Institute of Spices Research (IISR) — spices.res.in",
+        "AICRP on Spices — aicrps.res.in"
+      ]
+    }
+  },
+  "arecanut": {
+    "healthy_leaf": {
+      "title": "Healthy Arecanut Leaf",
+      "pathogen": "None detected",
+      "steps": [
+        "Continue routine monsoon and post-monsoon inspection of fronds for yellowing tips or brown leaf spots.",
+        "Maintain balanced NPK fertilization based on soil testing, along with organic manures (12 kg/tree/year) and lime where soil is acidic.",
+        "Keep drainage channels clear to prevent water stagnation during heavy rains."
+      ],
+      "sources": [
+        "ICAR-Central Plantation Crops Research Institute (CPCRI) — cpcri.gov.in",
+        "TNAU Agritech Portal (Arecanut Crop Protection) — tnau.ac.in"
+      ]
+    },
+    "healthy_nut": {
+      "title": "Healthy Arecanut Bunch / Nut",
+      "pathogen": "None detected",
+      "steps": [
+        "Protect bunches proactively before the southwest monsoon using 1% Bordeaux mixture spray or polythene bunch covers (125-200 gauge) where Koleroga is endemic.",
+        "Collect and destroy any fallen or rotting nuts from the garden floor to keep inoculum low.",
+        "Schedule timely harvesting and proper drying to maintain nut quality."
+      ],
+      "sources": [
+        "ICAR-Central Plantation Crops Research Institute (CPCRI) — cpcri.gov.in",
+        "ICAR-CCARI — ccari.res.in"
+      ]
+    },
+    "healthy_trunk": {
+      "title": "Healthy Arecanut Trunk",
+      "pathogen": "None detected",
+      "steps": [
+        "Protect south and south-west facing trunks on outer rows from harsh afternoon sun using shade trees or leaf-sheath wrapping.",
+        "Avoid mechanical wounds during harvesting or weeding that allow secondary fungal entry.",
+        "Inspect trunks periodically during monsoon months for cracks or reddish-brown ooze."
+      ],
+      "sources": [
+        "ICAR-Central Plantation Crops Research Institute (CPCRI) — cpcri.gov.in"
+      ]
+    },
+    "healthy_foot": {
+      "title": "Healthy Arecanut Foot / Root Base",
+      "pathogen": "None detected",
+      "steps": [
+        "Maintain clean basins and good surface drainage to avoid prolonged waterlogging around the root zone.",
+        "Apply organic amendments such as neem cake (1-2 kg/palm) fortified with Trichoderma spp. to support healthy root microbiology.",
+        "Avoid exposing or damaging surface roots during inter-cultivation."
+      ],
+      "sources": [
+        "ICAR-Central Plantation Crops Research Institute (CPCRI) — cpcri.gov.in"
+      ]
+    },
+    "mahali_koleroga": {
+      "title": "Mahali / Koleroga (Fruit Rot)",
+      "pathogen": "Phytophthora meadii / Phytophthora arecae (Oomycete)",
+      "steps": [
+        "Prophylactic Spraying (Pre-Monsoon): Thoroughly spray arecanut bunches with 1% Bordeaux mixture just before the onset of the southwest monsoon, followed by a second spray 40-45 days later (and a third if monsoon is prolonged).",
+        "Mechanical Barrier: Cover individual bunches tightly with polythene covers (125-200 gauge) before heavy rains to prevent rain-splash spread.",
+        "Phytosanitation: Collect and destroy fallen, rotting nuts and mummified bunches on the palms, as they carry fungal inoculum into the next season."
+      ],
+      "sources": [
+        "ICAR-Central Plantation Crops Research Institute (CPCRI) — cpcri.gov.in",
+        "ICAR-Central Coastal Agricultural Research Institute (CCARI) — ccari.res.in",
+        "TNAU Agritech Portal (Arecanut Fruit Rot) — tnau.ac.in"
+      ]
+    },
+    "yellow_leaf_disease": {
+      "title": "Yellow Leaf Disease (YLD)",
+      "pathogen": "Phytoplasma",
+      "steps": [
+        "Nutrition & Soil Care: No absolute chemical cure exists. Focus on boosting palm resilience with balanced NPK fertilizers supplemented with superphosphate, organic manures (12 kg/tree/year), and lime (1 kg/tree/year) to correct soil acidity.",
+        "Drainage & Stress Management: Ensure good garden drainage during monsoon and adequate irrigation during dry months.",
+        "Sanitation: In mildly affected or hotspot zones, remove and destroy severely infected, unproductive palms to limit further spread. Confirm local advisories with ICAR-CPCRI / KVK."
+      ],
+      "sources": [
+        "ICAR-Central Plantation Crops Research Institute (CPCRI) — cpcri.gov.in",
+        "TNAU Agritech Portal (Arecanut Yellow Leaf Disease) — tnau.ac.in"
+      ]
+    },
+    "bud_borer": {
+      "title": "Bud Borer / Bud Rot Damage",
+      "pathogen": "Crown-boring pests (spindle bug / caterpillars) and secondary Phytophthora bud rot",
+      "steps": [
+        "Pre-Monsoon Crown Protection: Spray the central crown/bud region thoroughly with 1% Bordeaux mixture before the monsoon and repeat 40-45 days later.",
+        "Early Curative Care (confirm with local agriculture officer): For early rotting, carefully clear decayed tissues from the bud area and apply 10% Bordeaux paste or recommended metalaxyl fungicide, covering the crown until new growth emerges.",
+        "Root-Zone Strength & Hygiene: Apply balanced fertilizers and neem cake (1-2 kg/palm) fortified with Trichoderma spp. Remove and destroy severely dead palms to limit secondary spread."
+      ],
+      "sources": [
+        "ICAR-Central Plantation Crops Research Institute (CPCRI) — cpcri.gov.in",
+        "TNAU Agritech Portal (Arecanut Bud Rot) — tnau.ac.in"
+      ]
+    },
+    "stem_bleeding": {
+      "title": "Stem Bleeding",
+      "pathogen": "Thielaviopsis paradoxa / Ceratocystis paradoxa (Fungal)",
+      "steps": [
+        "Mechanical Scraping & Wound Care: Completely scrape off affected bark down to healthy tissue using a clean draw-knife. Apply a paste of Trichoderma harzianum bio-formulation onto the wound, or paint with 10% Bordeaux paste.",
+        "Chemotherapy (confirm with local agriculture officer): Root feeding with systemic Hexaconazole 5 EC (2% solution, 100 ml/palm) at quarterly intervals may be used per CPCRI protocol to arrest internal fungal movement.",
+        "Drainage & Prevention: Avoid water stagnation around the trunk base and prevent physical injuries during farm operations."
+      ],
+      "sources": [
+        "ICAR-Central Plantation Crops Research Institute (CPCRI) — cpcri.gov.in"
+      ]
+    },
+    "stem_cracking": {
+      "title": "Stem Cracking (Sun-Scorch Disorder)",
+      "pathogen": "Abiotic disorder (intense solar radiation on south/south-west trunk sides)",
+      "steps": [
+        "Trunk Protection: Wrap or shade exposed south-west sides of vulnerable outer-row trunks using dried arecanut leaf sheaths, coconut fronds, or lime slurry whitewash to reflect solar heat.",
+        "Shade & Garden Alignment: Establish tall shade trees along southern and south-western peripheries. For new square-system plantings, CPCRI recommends deflecting the north-south line 35 degrees toward the west.",
+        "Mechanical Reinforcement: For deeply fissured or weakened trunks, stake and tie split arecanut stems or bamboo supports around the trunk to prevent wind snapping."
+      ],
+      "sources": [
+        "ICAR-Central Plantation Crops Research Institute (CPCRI) — cpcri.gov.in",
+        "TNAU Agritech Portal (Arecanut Sun-Scorch) — tnau.ac.in"
+      ]
+    }
+  }
+}

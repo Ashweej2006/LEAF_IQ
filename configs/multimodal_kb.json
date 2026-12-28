@@ -1,0 +1,88 @@
+{
+  "_meta": {
+    "description": "Structured multimodal context metadata (plant parts, environmental risk factors, and symptom descriptors) aligned strictly with configs/prevention.json. Used for deterministic image-context consistency checks and grounded retrieval."
+  },
+  "plant_parts": [
+    { "key": "leaf", "label": "Leaf / Frond" },
+    { "key": "nut", "label": "Fruit / Nut / Bunch" },
+    { "key": "stem", "label": "Trunk / Stem" },
+    { "key": "crown", "label": "Bud / Crown" },
+    { "key": "root", "label": "Root / Base / Foot" }
+  ],
+  "weather_options": [
+    { "key": "humid_monsoon", "label": "Monsoon / High Humidity" },
+    { "key": "waterlogged", "label": "Waterlogged / Poor Drainage" },
+    { "key": "dry_hot", "label": "Dry / Hot / Sunny" },
+    { "key": "normal", "label": "Mild / Normal" }
+  ],
+  "growth_stages": [
+    { "key": "seedling", "label": "Seedling / Nursery" },
+    { "key": "vegetative", "label": "Vegetative / Young Plant" },
+    { "key": "flowering_fruiting", "label": "Flowering / Fruiting" },
+    { "key": "mature", "label": "Mature / Harvest" }
+  ],
+  "symptom_tags": [
+    "brown/gray spots",
+    "yellowing",
+    "wilting",
+    "rotting / ooze",
+    "bleeding / cracks on trunk",
+    "water-soaked lesions",
+    "mottled / mosaic pattern",
+    "small / stunted leaves",
+    "white powdery patches",
+    "looks normal / healthy"
+  ],
+  "classes": {
+    "paddy": {
+      "healthy": { "category": "healthy", "plant_parts": ["leaf"], "high_risk_weather": [], "symptom_keywords": ["normal", "healthy", "green", "clean", "no spot"] },
+      "blast": { "category": "fungal", "plant_parts": ["leaf", "stem"], "high_risk_weather": ["humid_monsoon"], "symptom_keywords": ["spot", "lesion", "brown", "spindle", "diamond", "gray", "blast", "blight"] },
+      "bacterial_leaf_blight": { "category": "bacterial", "plant_parts": ["leaf"], "high_risk_weather": ["humid_monsoon", "waterlogged"], "symptom_keywords": ["yellow", "blight", "water-soaked", "lesion", "dry", "tip", "wavy", "margin", "ooze"] },
+      "brown_spot": { "category": "fungal", "plant_parts": ["leaf"], "high_risk_weather": ["humid_monsoon"], "symptom_keywords": ["brown", "spot", "oval", "circular", "dark", "nutrient", "yellow"] }
+    },
+    "banana": {
+      "healthy": { "category": "healthy", "plant_parts": ["leaf"], "high_risk_weather": [], "symptom_keywords": ["normal", "healthy", "green", "clean"] },
+      "sigatoka": { "category": "fungal", "plant_parts": ["leaf"], "high_risk_weather": ["humid_monsoon", "waterlogged"], "symptom_keywords": ["spot", "streak", "brown", "black", "yellow", "gray", "dried", "sigatoka"] },
+      "panama_disease": { "category": "fungal_soil", "plant_parts": ["leaf", "stem", "root"], "high_risk_weather": ["waterlogged", "humid_monsoon"], "symptom_keywords": ["wilt", "yellow", "collapse", "droop", "split", "pseudostem", "root", "vascular"] }
+    },
+    "brinjal": {
+      "healthy": { "category": "healthy", "plant_parts": ["leaf"], "high_risk_weather": [], "symptom_keywords": ["normal", "healthy", "green", "clean"] },
+      "bacterial_blight": { "category": "bacterial", "plant_parts": ["leaf", "stem"], "high_risk_weather": ["humid_monsoon", "waterlogged"], "symptom_keywords": ["blight", "water-soaked", "spot", "brown", "wilt", "lesion", "yellow"] },
+      "bacterial_wilt": { "category": "bacterial_soil", "plant_parts": ["leaf", "stem", "root"], "high_risk_weather": ["waterlogged", "humid_monsoon"], "symptom_keywords": ["wilt", "droop", "collapse", "root", "stem", "sudden"] },
+      "bacterial_leaf_spot": { "category": "bacterial", "plant_parts": ["leaf"], "high_risk_weather": ["humid_monsoon"], "symptom_keywords": ["water-soaked", "spot", "brown", "lesion", "dark"] },
+      "cercospora_leaf_spot": { "category": "fungal", "plant_parts": ["leaf"], "high_risk_weather": ["humid_monsoon"], "symptom_keywords": ["spot", "gray", "brown", "ring", "circular", "yellow"] },
+      "powdery_mildew": { "category": "fungal", "plant_parts": ["leaf"], "high_risk_weather": ["dry_hot", "humid_monsoon"], "symptom_keywords": ["white", "powdery", "dust", "patch", "underside"] },
+      "little_leaf": { "category": "phytoplasma", "plant_parts": ["leaf"], "high_risk_weather": ["dry_hot"], "symptom_keywords": ["small", "tiny", "stunt", "cluster", "narrow", "little", "dwarf"] },
+      "mosaic_virus": { "category": "viral", "plant_parts": ["leaf"], "high_risk_weather": ["dry_hot"], "symptom_keywords": ["mosaic", "mottled", "patch", "stunt", "curl", "yellow", "light green", "virus"] }
+    },
+    "coconut": {
+      "bud_rot": { "category": "oomycete", "plant_parts": ["crown", "leaf"], "high_risk_weather": ["humid_monsoon", "waterlogged"], "symptom_keywords": ["rot", "bud", "crown", "spindle", "ooze", "foul", "wilt", "droop"] },
+      "bud_root_dropping": { "category": "complex", "plant_parts": ["crown", "root", "leaf"], "high_risk_weather": ["waterlogged", "humid_monsoon"], "symptom_keywords": ["drop", "bud", "root", "wilt", "yellow", "decline", "rot"] },
+      "gray_leaf_spot": { "category": "fungal", "plant_parts": ["leaf"], "high_risk_weather": ["humid_monsoon"], "symptom_keywords": ["gray", "spot", "brown", "blight", "dry", "leaflet", "frond"] },
+      "leaf_rot": { "category": "fungal", "plant_parts": ["leaf", "crown"], "high_risk_weather": ["humid_monsoon", "waterlogged"], "symptom_keywords": ["rot", "black", "brown", "spindle", "leaflet", "wet", "blight"] },
+      "stem_bleeding": { "category": "fungal", "plant_parts": ["stem"], "high_risk_weather": ["waterlogged", "dry_hot"], "symptom_keywords": ["bleeding", "ooze", "reddish", "brown", "trunk", "stem", "crack", "bark", "lesion"] }
+    },
+    "black_pepper": {
+      "healthy": { "category": "healthy", "plant_parts": ["leaf"], "high_risk_weather": [], "symptom_keywords": ["normal", "healthy", "green", "clean"] },
+      "quick_wilt": { "category": "oomycete", "plant_parts": ["leaf", "stem", "root"], "high_risk_weather": ["humid_monsoon", "waterlogged"], "symptom_keywords": ["wilt", "water-soaked", "rot", "black", "drop", "sudden", "root", "runner"] },
+      "slow_wilt": { "category": "nematode_complex", "plant_parts": ["leaf", "root"], "high_risk_weather": ["waterlogged", "dry_hot"], "symptom_keywords": ["yellow", "wilt", "slow", "decline", "stunt", "pale", "root", "foliar"] },
+      "brown_spot": { "category": "fungal", "plant_parts": ["leaf", "nut"], "high_risk_weather": ["humid_monsoon"], "symptom_keywords": ["brown", "spot", "black", "anthracnose", "lesion"] },
+      "leaf_blight": { "category": "oomycete", "plant_parts": ["leaf"], "high_risk_weather": ["humid_monsoon", "waterlogged"], "symptom_keywords": ["blight", "water-soaked", "dark", "rot", "spot", "brown"] },
+      "little_leaf": { "category": "complex", "plant_parts": ["leaf"], "high_risk_weather": ["dry_hot"], "symptom_keywords": ["small", "little", "stunt", "narrow", "dwarf", "yellow"] },
+      "pollu_beetle": { "category": "pest", "plant_parts": ["leaf", "nut"], "high_risk_weather": ["humid_monsoon"], "symptom_keywords": ["hole", "beetle", "hollow", "berry", "spike", "chew", "pest"] },
+      "thrips": { "category": "pest", "plant_parts": ["leaf"], "high_risk_weather": ["dry_hot"], "symptom_keywords": ["gall", "curl", "distort", "thrips", "margin", "sucking"] },
+      "white_spot": { "category": "pest", "plant_parts": ["leaf"], "high_risk_weather": ["dry_hot"], "symptom_keywords": ["white", "spot", "speck", "scale", "stipple"] }
+    },
+    "arecanut": {
+      "healthy_leaf": { "category": "healthy", "plant_parts": ["leaf"], "high_risk_weather": [], "symptom_keywords": ["normal", "healthy", "green", "clean", "frond"] },
+      "healthy_nut": { "category": "healthy", "plant_parts": ["nut"], "high_risk_weather": [], "symptom_keywords": ["normal", "healthy", "nut", "bunch", "clean"] },
+      "healthy_trunk": { "category": "healthy", "plant_parts": ["stem"], "high_risk_weather": [], "symptom_keywords": ["normal", "healthy", "trunk", "stem", "clean"] },
+      "healthy_foot": { "category": "healthy", "plant_parts": ["root"], "high_risk_weather": [], "symptom_keywords": ["normal", "healthy", "root", "foot", "base", "clean"] },
+      "mahali_koleroga": { "category": "oomycete", "plant_parts": ["nut"], "high_risk_weather": ["humid_monsoon", "waterlogged"], "symptom_keywords": ["rot", "nut", "fruit", "drop", "fallen", "white", "bunch", "koleroga", "mahali", "water-soaked"] },
+      "yellow_leaf_disease": { "category": "phytoplasma", "plant_parts": ["leaf"], "high_risk_weather": ["waterlogged", "humid_monsoon"], "symptom_keywords": ["yellow", "frond", "tip", "stunt", "decline", "tapering", "nut", "crown"] },
+      "bud_borer": { "category": "pest_complex", "plant_parts": ["crown"], "high_risk_weather": ["humid_monsoon"], "symptom_keywords": ["bud", "crown", "rot", "borer", "spindle", "hole", "dead", "ooze"] },
+      "stem_bleeding": { "category": "fungal", "plant_parts": ["stem"], "high_risk_weather": ["waterlogged", "humid_monsoon"], "symptom_keywords": ["bleeding", "ooze", "reddish", "brown", "trunk", "stem", "bark", "rot"] },
+      "stem_cracking": { "category": "abiotic", "plant_parts": ["stem"], "high_risk_weather": ["dry_hot"], "symptom_keywords": ["crack", "split", "trunk", "stem", "scorch", "sun", "fissure", "dry"] }
+    }
+  }
+}

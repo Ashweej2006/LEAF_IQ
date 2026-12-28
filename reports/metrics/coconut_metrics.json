@@ -1,0 +1,178 @@
+{
+  "crop": "coconut",
+  "display_name": "Coconut",
+  "backbone": "mobilenet_v3_large",
+  "test_count": 733,
+  "val_count": 734,
+  "test_accuracy": 0.9986,
+  "macro_precision": 0.999,
+  "macro_recall": 0.9993,
+  "macro_f1": 0.9992,
+  "all_classes_meet_85_recall_target": true,
+  "per_class": {
+    "bud_root_dropping": {
+      "display_label": "Bud Root Dropping",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 54,
+      "meets_85_recall_target": true
+    },
+    "bud_rot": {
+      "display_label": "Bud Rot",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 64,
+      "meets_85_recall_target": true
+    },
+    "gray_leaf_spot": {
+      "display_label": "Gray Leaf Spot",
+      "precision": 1.0,
+      "recall": 0.9965,
+      "f1": 0.9982,
+      "support": 286,
+      "meets_85_recall_target": true
+    },
+    "leaf_rot": {
+      "display_label": "Leaf Rot",
+      "precision": 0.9952,
+      "recall": 1.0,
+      "f1": 0.9976,
+      "support": 208,
+      "meets_85_recall_target": true
+    },
+    "stem_bleeding": {
+      "display_label": "Stem Bleeding",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 121,
+      "meets_85_recall_target": true
+    }
+  },
+  "confusion_matrix": [
+    [
+      54,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      64,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      285,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      208,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      121
+    ]
+  ],
+  "classes": [
+    "bud_root_dropping",
+    "bud_rot",
+    "gray_leaf_spot",
+    "leaf_rot",
+    "stem_bleeding"
+  ],
+  "tuned_threshold": 0.7,
+  "validation_threshold_sweep": [
+    {
+      "threshold": 0.5,
+      "coverage": 0.9973,
+      "selective_accuracy": 1.0,
+      "rejected_count": 2
+    },
+    {
+      "threshold": 0.55,
+      "coverage": 0.9959,
+      "selective_accuracy": 1.0,
+      "rejected_count": 3
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.9877,
+      "selective_accuracy": 1.0,
+      "rejected_count": 9
+    },
+    {
+      "threshold": 0.65,
+      "coverage": 0.9823,
+      "selective_accuracy": 1.0,
+      "rejected_count": 13
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.9741,
+      "selective_accuracy": 1.0,
+      "rejected_count": 19
+    },
+    {
+      "threshold": 0.75,
+      "coverage": 0.9619,
+      "selective_accuracy": 1.0,
+      "rejected_count": 28
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.9292,
+      "selective_accuracy": 1.0,
+      "rejected_count": 52
+    },
+    {
+      "threshold": 0.85,
+      "coverage": 0.812,
+      "selective_accuracy": 1.0,
+      "rejected_count": 138
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.6049,
+      "selective_accuracy": 1.0,
+      "rejected_count": 290
+    },
+    {
+      "threshold": 0.95,
+      "coverage": 0.2738,
+      "selective_accuracy": 1.0,
+      "rejected_count": 533
+    }
+  ],
+  "test_selective_at_0_70": {
+    "threshold": 0.7,
+    "coverage": 0.9809,
+    "accepted_count": 719,
+    "abstained_count": 14,
+    "selective_accuracy": 1.0
+  },
+  "test_selective_at_tuned": {
+    "threshold": 0.7,
+    "coverage": 0.9809,
+    "accepted_count": 719,
+    "abstained_count": 14,
+    "selective_accuracy": 1.0
+  },
+  "latency": {
+    "onnx_cpu_ms_median": 3.5
+  }
+}

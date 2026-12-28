@@ -1,0 +1,55 @@
+{
+  "crop": "banana",
+  "display_name": "Banana",
+  "dataset_source": "Banana and Banana Leaf Dataset (Hugging Face AgML mirror: InriaXagriscienceFM/banana_and_banana_leaf_for_class_classification)",
+  "hf_repo": "InriaXagriscienceFM/banana_and_banana_leaf_for_class_classification",
+  "chosen_classes": [
+    "healthy",
+    "panama_disease",
+    "sigatoka"
+  ],
+  "raw_counts_all_classes": {
+    "Healthy Banana  leaf": 1057,
+    "Anthracnose": 839,
+    "Black and Yellow Sigatoka": 126,
+    "Banana Split Peel": 85,
+    "Healthy Banana": 75,
+    "Banana Fruit-Scarring Beetle": 69,
+    "Panama Wilt Disease": 54,
+    "Chewing insect damage on banana leaf": 53,
+    "Banana Skipper Damage": 17
+  },
+  "kept_before_dedup": {
+    "sigatoka": 126,
+    "healthy": 1054,
+    "panama_disease": 54
+  },
+  "rejected_quality": {
+    "blurry": 3
+  },
+  "removed_duplicates": 167,
+  "removed_cross_class_collisions": 8,
+  "total_clean_images": 1051,
+  "num_near_duplicate_groups": 479,
+  "split_counts": {
+    "train": {
+      "healthy": 630,
+      "panama_disease": 31,
+      "sigatoka": 73
+    },
+    "val": {
+      "healthy": 136,
+      "panama_disease": 7,
+      "sigatoka": 16
+    },
+    "test": {
+      "healthy": 135,
+      "panama_disease": 7,
+      "sigatoka": 16
+    }
+  },
+  "blur_threshold_laplacian": 25.0,
+  "min_dim": 96,
+  "save_max_dim": 320,
+  "seed": 42
+}

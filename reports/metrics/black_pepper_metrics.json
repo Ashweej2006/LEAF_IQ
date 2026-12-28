@@ -1,0 +1,140 @@
+{
+  "crop": "black_pepper",
+  "display_name": "Black Pepper",
+  "backbone": "mobilenet_v3_large",
+  "test_count": 56,
+  "val_count": 57,
+  "test_accuracy": 0.9821,
+  "macro_precision": 0.9792,
+  "macro_recall": 0.9815,
+  "macro_f1": 0.9797,
+  "all_classes_meet_85_recall_target": true,
+  "per_class": {
+    "healthy": {
+      "display_label": "Healthy",
+      "precision": 0.9375,
+      "recall": 1.0,
+      "f1": 0.9677,
+      "support": 15,
+      "meets_85_recall_target": true
+    },
+    "little_leaf": {
+      "display_label": "Little Leaf",
+      "precision": 1.0,
+      "recall": 0.9444,
+      "f1": 0.9714,
+      "support": 18,
+      "meets_85_recall_target": true
+    },
+    "slow_wilt": {
+      "display_label": "Slow Wilt (Slow Decline)",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 23,
+      "meets_85_recall_target": true
+    }
+  },
+  "confusion_matrix": [
+    [
+      15,
+      0,
+      0
+    ],
+    [
+      1,
+      17,
+      0
+    ],
+    [
+      0,
+      0,
+      23
+    ]
+  ],
+  "classes": [
+    "healthy",
+    "little_leaf",
+    "slow_wilt"
+  ],
+  "tuned_threshold": 0.7,
+  "validation_threshold_sweep": [
+    {
+      "threshold": 0.5,
+      "coverage": 1.0,
+      "selective_accuracy": 1.0,
+      "rejected_count": 0
+    },
+    {
+      "threshold": 0.55,
+      "coverage": 0.9825,
+      "selective_accuracy": 1.0,
+      "rejected_count": 1
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.9825,
+      "selective_accuracy": 1.0,
+      "rejected_count": 1
+    },
+    {
+      "threshold": 0.65,
+      "coverage": 0.9649,
+      "selective_accuracy": 1.0,
+      "rejected_count": 2
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.9649,
+      "selective_accuracy": 1.0,
+      "rejected_count": 2
+    },
+    {
+      "threshold": 0.75,
+      "coverage": 0.9649,
+      "selective_accuracy": 1.0,
+      "rejected_count": 2
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.9649,
+      "selective_accuracy": 1.0,
+      "rejected_count": 2
+    },
+    {
+      "threshold": 0.85,
+      "coverage": 0.9474,
+      "selective_accuracy": 1.0,
+      "rejected_count": 3
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.8772,
+      "selective_accuracy": 1.0,
+      "rejected_count": 7
+    },
+    {
+      "threshold": 0.95,
+      "coverage": 0.6667,
+      "selective_accuracy": 1.0,
+      "rejected_count": 19
+    }
+  ],
+  "test_selective_at_0_70": {
+    "threshold": 0.7,
+    "coverage": 0.9821,
+    "accepted_count": 55,
+    "abstained_count": 1,
+    "selective_accuracy": 1.0
+  },
+  "test_selective_at_tuned": {
+    "threshold": 0.7,
+    "coverage": 0.9821,
+    "accepted_count": 55,
+    "abstained_count": 1,
+    "selective_accuracy": 1.0
+  },
+  "latency": {
+    "onnx_cpu_ms_median": 4.07
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "crop": "black_pepper",
+  "display_name": "Black Pepper",
+  "dataset_source": "PepperMate Ceylon Black Pepper Dataset (Zenodo 10.5281/zenodo.14835154 via Hugging Face AgML mirror: InriaXagriscienceFM/peppermate_ceylon_black_pepper_leaf_dise_unlabeled)",
+  "hf_repo": "InriaXagriscienceFM/peppermate_ceylon_black_pepper_leaf_dise_unlabeled",
+  "chosen_classes": [
+    "healthy",
+    "little_leaf",
+    "slow_wilt"
+  ],
+  "raw_counts_all_classes": {
+    "slow_wilt": 315,
+    "little_leaf": 175,
+    "thrips": 156,
+    "healthy": 145,
+    "white_spot": 118,
+    "quick_wilt": 114,
+    "brown_spot": 100,
+    "leaf_blight": 87,
+    "pollu_beetle": 83
+  },
+  "kept_before_dedup": {
+    "brown_spot": 100,
+    "healthy": 145,
+    "leaf_blight": 87,
+    "little_leaf": 175,
+    "pollu_beetle": 83,
+    "quick_wilt": 114,
+    "slow_wilt": 315,
+    "thrips": 156,
+    "white_spot": 118
+  },
+  "rejected_quality": {},
+  "removed_duplicates": 259,
+  "removed_cross_class_collisions": 2,
+  "total_clean_images": 372,
+  "num_near_duplicate_groups": 260,
+  "split_counts": {
+    "train": {
+      "healthy": 69,
+      "little_leaf": 82,
+      "slow_wilt": 108
+    },
+    "val": {
+      "healthy": 15,
+      "little_leaf": 18,
+      "slow_wilt": 24
+    },
+    "test": {
+      "healthy": 15,
+      "little_leaf": 18,
+      "slow_wilt": 23
+    }
+  },
+  "blur_threshold_laplacian": 25.0,
+  "min_dim": 96,
+  "save_max_dim": 320,
+  "seed": 42
+}

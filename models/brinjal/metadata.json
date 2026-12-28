@@ -1,0 +1,69 @@
+{
+  "crop": "brinjal",
+  "display_name": "Brinjal (Eggplant)",
+  "dataset_source": "SLIF-Brinjal (Hugging Face AgML mirror: InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi)",
+  "backbone": "mobilenet_v3_large",
+  "img_size": 224,
+  "classes": [
+    "bacterial_blight",
+    "healthy",
+    "mosaic_virus"
+  ],
+  "display_labels": {
+    "bacterial_blight": "Bacterial Blight",
+    "healthy": "Healthy",
+    "mosaic_virus": "Mosaic Virus"
+  },
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "confidence_threshold": 0.7,
+  "onnx_available": true,
+  "best_epoch": 16,
+  "best_val_macro_recall": 0.9681,
+  "best_val_loss": 0.1508,
+  "train_time_seconds": 419.5,
+  "train_count": 1527,
+  "val_count": 328,
+  "test_count": 328,
+  "test_accuracy": 0.9665,
+  "macro_precision": 0.9682,
+  "macro_recall": 0.9721,
+  "per_class_metrics": {
+    "bacterial_blight": {
+      "display_label": "Bacterial Blight",
+      "precision": 0.9196,
+      "recall": 0.981,
+      "f1": 0.9493,
+      "support": 105,
+      "meets_85_recall_target": true
+    },
+    "healthy": {
+      "display_label": "Healthy",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 84,
+      "meets_85_recall_target": true
+    },
+    "mosaic_virus": {
+      "display_label": "Mosaic Virus",
+      "precision": 0.9848,
+      "recall": 0.9353,
+      "f1": 0.9594,
+      "support": 139,
+      "meets_85_recall_target": true
+    }
+  },
+  "all_classes_meet_85_recall_target": true,
+  "latency": {
+    "onnx_cpu_ms_median": 3.13
+  }
+}

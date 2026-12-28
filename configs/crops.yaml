@@ -1,0 +1,197 @@
+crops:
+  paddy:
+    display_name: "Paddy (Rice)"
+    status: "ready"
+    build_order: 1
+    dataset_source: "Paddy Doctor (Hugging Face mirror: anthony2261/paddy-disease-classification)"
+    hf_repo: "anthony2261/paddy-disease-classification"
+    hf_files:
+      - "data/train-00000-of-00002-a929229f3aaf7166.parquet"
+      - "data/train-00001-of-00002-4c2a20b9469e90df.parquet"
+    backbone: "mobilenet_v3_large"
+    img_size: 224
+    default_threshold: 0.70
+    # Label names in the HF parquet metadata -> canonical class key
+    class_map:
+      normal: "healthy"
+      blast: "blast"
+      bacterial_leaf_blight: "bacterial_leaf_blight"
+      brown_spot: "brown_spot"
+    display_labels:
+      healthy: "Healthy"
+      blast: "Blast"
+      bacterial_leaf_blight: "Bacterial Leaf Blight"
+      brown_spot: "Brown Spot"
+
+  banana:
+    display_name: "Banana"
+    status: "ready"
+    build_order: 2
+    dataset_source: "Banana and Banana Leaf Dataset (Hugging Face AgML mirror: InriaXagriscienceFM/banana_and_banana_leaf_for_class_classification)"
+    hf_repo: "InriaXagriscienceFM/banana_and_banana_leaf_for_class_classification"
+    hf_files:
+      - "data/train-00000-of-00001.parquet"
+    backbone: "mobilenet_v3_large"
+    img_size: 224
+    default_threshold: 0.70
+    class_map:
+      "Healthy Banana  leaf": "healthy"
+      "Black and Yellow Sigatoka": "sigatoka"
+      "Panama Wilt Disease": "panama_disease"
+    display_labels:
+      healthy: "Healthy"
+      sigatoka: "Sigatoka Leaf Spot"
+      panama_disease: "Panama Disease (Fusarium Wilt)"
+
+  brinjal:
+    display_name: "Brinjal (Eggplant)"
+    status: "ready"
+    build_order: 3
+    dataset_source: "SLIF-Brinjal (Hugging Face AgML mirror: InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi)"
+    hf_repo: "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi"
+    hf_files:
+      - "data/train-00000-of-00005.parquet"
+      - "data/train-00001-of-00005.parquet"
+      - "data/train-00002-of-00005.parquet"
+      - "data/train-00003-of-00005.parquet"
+      - "data/train-00004-of-00005.parquet"
+    backbone: "mobilenet_v3_large"
+    img_size: 224
+    default_threshold: 0.70
+    # Selected dynamically after counting all 8 classes (Healthy + top 2 diseases).
+    # Populated/confirmed by data_pipeline.py into models/brinjal/metadata.json & reports/brinjal_class_counts.json.
+    auto_select_top_diseases: 2
+    class_map:
+      "Healthy": "healthy"
+      "Bacterial_Blight": "bacterial_blight"
+      "Bacterial_Leaf_Spot": "bacterial_leaf_spot"
+      "Bacterial_Wilt": "bacterial_wilt"
+      "Cercospora_Leaf_Spot": "cercospora_leaf_spot"
+      "Little_Leaf": "little_leaf"
+      "Mosaic_Virus": "mosaic_virus"
+      "Powdery_Mildew": "powdery_mildew"
+    display_labels:
+      healthy: "Healthy"
+      bacterial_blight: "Bacterial Blight"
+      bacterial_leaf_spot: "Bacterial Leaf Spot"
+      bacterial_wilt: "Bacterial Wilt"
+      cercospora_leaf_spot: "Cercospora Leaf Spot"
+      little_leaf: "Little Leaf (Phytoplasma)"
+      mosaic_virus: "Mosaic Virus"
+      powdery_mildew: "Powdery Mildew"
+
+  coconut:
+    display_name: "Coconut"
+    status: "ready"
+    build_order: 4
+    dataset_source: "Coconut Tree Disease Dataset (Patil et al. / Mendeley 10.17632/gh56wbsnj5.1 via Hugging Face AgML mirror: Project-AgML/coconut_tree_disease_classification)"
+    hf_repo: "Project-AgML/coconut_tree_disease_classification"
+    hf_files:
+      - "data/train-00000-of-00003.parquet"
+      - "data/train-00001-of-00003.parquet"
+      - "data/train-00002-of-00003.parquet"
+    backbone: "mobilenet_v3_large"
+    img_size: 224
+    default_threshold: 0.70
+    label_names:
+      - "Bud_Root_Dropping"
+      - "Bud_Rot"
+      - "Gray_Leaf_Spot"
+      - "Leaf_Rot"
+      - "Stem_Bleeding"
+    note: "Trained on 5 disease classes only — Healthy class not present in public dataset yet."
+    class_map:
+      "Bud_Root_Dropping": "bud_root_dropping"
+      "Bud_Rot": "bud_rot"
+      "Gray_Leaf_Spot": "gray_leaf_spot"
+      "Leaf_Rot": "leaf_rot"
+      "Stem_Bleeding": "stem_bleeding"
+    display_labels:
+      bud_root_dropping: "Bud Root Dropping"
+      bud_rot: "Bud Rot"
+      gray_leaf_spot: "Gray Leaf Spot"
+      leaf_rot: "Leaf Rot"
+      stem_bleeding: "Stem Bleeding"
+
+  black_pepper:
+    display_name: "Black Pepper"
+    status: "ready"
+    build_order: 5
+    dataset_source: "PepperMate Ceylon Black Pepper Dataset (Zenodo 10.5281/zenodo.14835154 via Hugging Face AgML mirror: InriaXagriscienceFM/peppermate_ceylon_black_pepper_leaf_dise_unlabeled)"
+    hf_repo: "InriaXagriscienceFM/peppermate_ceylon_black_pepper_leaf_dise_unlabeled"
+    hf_files:
+      - "data/train-00000-of-00001.parquet"
+    backbone: "mobilenet_v3_large"
+    img_size: 224
+    default_threshold: 0.70
+    auto_select_top_diseases: 2
+    # Segmented black-background leaves need tighter dHash thresholds to avoid over-merging
+    exact_dup_dist: 0
+    near_dup_dist: 2
+    class_map:
+      "healthy": "healthy"
+      "brown_spot": "brown_spot"
+      "leaf_blight": "leaf_blight"
+      "little_leaf": "little_leaf"
+      "pollu_beetle": "pollu_beetle"
+      "quick_wilt": "quick_wilt"
+      "slow_wilt": "slow_wilt"
+      "thrips": "thrips"
+      "white_spot": "white_spot"
+    display_labels:
+      healthy: "Healthy"
+      brown_spot: "Brown Spot (Anthracnose)"
+      leaf_blight: "Leaf Blight"
+      little_leaf: "Little Leaf"
+      pollu_beetle: "Pollu Beetle Damage"
+      quick_wilt: "Quick Wilt (Foot Rot)"
+      slow_wilt: "Slow Wilt (Slow Decline)"
+      thrips: "Thrips Damage"
+      white_spot: "White Spot"
+
+  arecanut:
+    display_name: "Arecanut"
+    status: "ready"
+    build_order: 6
+    dataset_source: "Arecanut Plant Disease Dataset (9-class Karnataka dataset: tejpaviraj/arecanut mirror via Hugging Face AgML: InriaXagriscienceFM/areca_catechu_arecanut_plant_disease_unlabeled)"
+    hf_repo: "InriaXagriscienceFM/areca_catechu_arecanut_plant_disease_unlabeled"
+    hf_files:
+      - "data/train-00000-of-00003.parquet"
+      - "data/train-00001-of-00003.parquet"
+      - "data/train-00002-of-00003.parquet"
+    backbone: "mobilenet_v3_large"
+    img_size: 224
+    default_threshold: 0.70
+    exact_dup_dist: 1
+    near_dup_dist: 5
+    # Visually verified label order 0..8 from parquet thumbnails
+    label_names:
+      - "bud_borer"
+      - "healthy_foot"
+      - "healthy_leaf"
+      - "healthy_nut"
+      - "healthy_trunk"
+      - "mahali_koleroga"
+      - "stem_cracking"
+      - "stem_bleeding"
+      - "yellow_leaf_disease"
+    class_map:
+      "bud_borer": "bud_borer"
+      "healthy_foot": "healthy_foot"
+      "healthy_leaf": "healthy_leaf"
+      "healthy_nut": "healthy_nut"
+      "healthy_trunk": "healthy_trunk"
+      "mahali_koleroga": "mahali_koleroga"
+      "stem_cracking": "stem_cracking"
+      "stem_bleeding": "stem_bleeding"
+      "yellow_leaf_disease": "yellow_leaf_disease"
+    display_labels:
+      bud_borer: "Bud Borer / Bud Rot Damage"
+      healthy_foot: "Healthy Foot (Root Base)"
+      healthy_leaf: "Healthy Leaf"
+      healthy_nut: "Healthy Nut"
+      healthy_trunk: "Healthy Trunk"
+      mahali_koleroga: "Mahali Koleroga (Fruit Rot)"
+      stem_cracking: "Stem Cracking (Sun-Scorch)"
+      stem_bleeding: "Stem Bleeding"
+      yellow_leaf_disease: "Yellow Leaf Disease (YLD)"

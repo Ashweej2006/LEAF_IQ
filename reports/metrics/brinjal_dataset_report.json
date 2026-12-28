@@ -1,0 +1,57 @@
+{
+  "crop": "brinjal",
+  "display_name": "Brinjal (Eggplant)",
+  "dataset_source": "SLIF-Brinjal (Hugging Face AgML mirror: InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi)",
+  "hf_repo": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+  "chosen_classes": [
+    "healthy",
+    "bacterial_blight",
+    "mosaic_virus"
+  ],
+  "raw_counts_all_classes": {
+    "Mosaic_Virus": 2273,
+    "Bacterial_Blight": 1889,
+    "Bacterial_Leaf_Spot": 1736,
+    "Bacterial_Wilt": 1622,
+    "Powdery_Mildew": 1621,
+    "Healthy": 1606,
+    "Cercospora_Leaf_Spot": 1512,
+    "Little_Leaf": 1430
+  },
+  "kept_before_dedup": {
+    "bacterial_blight": 1889,
+    "bacterial_leaf_spot": 1736,
+    "bacterial_wilt": 1622,
+    "healthy": 1606,
+    "little_leaf": 1430,
+    "mosaic_virus": 2273,
+    "powdery_mildew": 1621,
+    "cercospora_leaf_spot": 1512
+  },
+  "rejected_quality": {},
+  "removed_duplicates": 3585,
+  "removed_cross_class_collisions": 0,
+  "total_clean_images": 2183,
+  "num_near_duplicate_groups": 1845,
+  "split_counts": {
+    "train": {
+      "bacterial_blight": 491,
+      "healthy": 389,
+      "mosaic_virus": 647
+    },
+    "val": {
+      "bacterial_blight": 105,
+      "healthy": 84,
+      "mosaic_virus": 139
+    },
+    "test": {
+      "bacterial_blight": 105,
+      "healthy": 84,
+      "mosaic_virus": 139
+    }
+  },
+  "blur_threshold_laplacian": 25.0,
+  "min_dim": 96,
+  "save_max_dim": 320,
+  "seed": 42
+}

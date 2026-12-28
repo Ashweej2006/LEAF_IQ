@@ -1,0 +1,69 @@
+{
+  "crop": "black_pepper",
+  "display_name": "Black Pepper",
+  "dataset_source": "PepperMate Ceylon Black Pepper Dataset (Zenodo 10.5281/zenodo.14835154 via Hugging Face AgML mirror: InriaXagriscienceFM/peppermate_ceylon_black_pepper_leaf_dise_unlabeled)",
+  "backbone": "mobilenet_v3_large",
+  "img_size": 224,
+  "classes": [
+    "healthy",
+    "little_leaf",
+    "slow_wilt"
+  ],
+  "display_labels": {
+    "healthy": "Healthy",
+    "little_leaf": "Little Leaf",
+    "slow_wilt": "Slow Wilt (Slow Decline)"
+  },
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "confidence_threshold": 0.7,
+  "onnx_available": true,
+  "best_epoch": 20,
+  "best_val_macro_recall": 1.0,
+  "best_val_loss": 0.0606,
+  "train_time_seconds": 83.2,
+  "train_count": 259,
+  "val_count": 57,
+  "test_count": 56,
+  "test_accuracy": 0.9821,
+  "macro_precision": 0.9792,
+  "macro_recall": 0.9815,
+  "per_class_metrics": {
+    "healthy": {
+      "display_label": "Healthy",
+      "precision": 0.9375,
+      "recall": 1.0,
+      "f1": 0.9677,
+      "support": 15,
+      "meets_85_recall_target": true
+    },
+    "little_leaf": {
+      "display_label": "Little Leaf",
+      "precision": 1.0,
+      "recall": 0.9444,
+      "f1": 0.9714,
+      "support": 18,
+      "meets_85_recall_target": true
+    },
+    "slow_wilt": {
+      "display_label": "Slow Wilt (Slow Decline)",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 23,
+      "meets_85_recall_target": true
+    }
+  },
+  "all_classes_meet_85_recall_target": true,
+  "latency": {
+    "onnx_cpu_ms_median": 4.07
+  }
+}

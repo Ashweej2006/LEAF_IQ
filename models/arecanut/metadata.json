@@ -1,0 +1,129 @@
+{
+  "crop": "arecanut",
+  "display_name": "Arecanut",
+  "dataset_source": "Arecanut Plant Disease Dataset (9-class Karnataka dataset: tejpaviraj/arecanut mirror via Hugging Face AgML: InriaXagriscienceFM/areca_catechu_arecanut_plant_disease_unlabeled)",
+  "backbone": "mobilenet_v3_large",
+  "img_size": 224,
+  "classes": [
+    "bud_borer",
+    "healthy_foot",
+    "healthy_leaf",
+    "healthy_nut",
+    "healthy_trunk",
+    "mahali_koleroga",
+    "stem_bleeding",
+    "stem_cracking",
+    "yellow_leaf_disease"
+  ],
+  "display_labels": {
+    "bud_borer": "Bud Borer / Bud Rot Damage",
+    "healthy_foot": "Healthy Foot (Root Base)",
+    "healthy_leaf": "Healthy Leaf",
+    "healthy_nut": "Healthy Nut",
+    "healthy_trunk": "Healthy Trunk",
+    "mahali_koleroga": "Mahali Koleroga (Fruit Rot)",
+    "stem_bleeding": "Stem Bleeding",
+    "stem_cracking": "Stem Cracking (Sun-Scorch)",
+    "yellow_leaf_disease": "Yellow Leaf Disease (YLD)"
+  },
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "confidence_threshold": 0.7,
+  "onnx_available": true,
+  "best_epoch": 10,
+  "best_val_macro_recall": 1.0,
+  "best_val_loss": 0.0535,
+  "train_time_seconds": 148.7,
+  "train_count": 572,
+  "val_count": 126,
+  "test_count": 124,
+  "test_accuracy": 1.0,
+  "macro_precision": 1.0,
+  "macro_recall": 1.0,
+  "per_class_metrics": {
+    "bud_borer": {
+      "display_label": "Bud Borer / Bud Rot Damage",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 15,
+      "meets_85_recall_target": true
+    },
+    "healthy_foot": {
+      "display_label": "Healthy Foot (Root Base)",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 7,
+      "meets_85_recall_target": true
+    },
+    "healthy_leaf": {
+      "display_label": "Healthy Leaf",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 15,
+      "meets_85_recall_target": true
+    },
+    "healthy_nut": {
+      "display_label": "Healthy Nut",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 14,
+      "meets_85_recall_target": true
+    },
+    "healthy_trunk": {
+      "display_label": "Healthy Trunk",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 14,
+      "meets_85_recall_target": true
+    },
+    "mahali_koleroga": {
+      "display_label": "Mahali Koleroga (Fruit Rot)",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 15,
+      "meets_85_recall_target": true
+    },
+    "stem_bleeding": {
+      "display_label": "Stem Bleeding",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 15,
+      "meets_85_recall_target": true
+    },
+    "stem_cracking": {
+      "display_label": "Stem Cracking (Sun-Scorch)",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 14,
+      "meets_85_recall_target": true
+    },
+    "yellow_leaf_disease": {
+      "display_label": "Yellow Leaf Disease (YLD)",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 15,
+      "meets_85_recall_target": true
+    }
+  },
+  "all_classes_meet_85_recall_target": true,
+  "latency": {
+    "onnx_cpu_ms_median": 3.09
+  }
+}

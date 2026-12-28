@@ -1,0 +1,59 @@
+{
+  "crop": "paddy",
+  "display_name": "Paddy (Rice)",
+  "dataset_source": "Paddy Doctor (Hugging Face mirror: anthony2261/paddy-disease-classification)",
+  "hf_repo": "anthony2261/paddy-disease-classification",
+  "chosen_classes": [
+    "bacterial_leaf_blight",
+    "blast",
+    "brown_spot",
+    "healthy"
+  ],
+  "raw_counts_all_classes": {
+    "normal": 1764,
+    "blast": 1738,
+    "hispa": 1594,
+    "dead_heart": 1442,
+    "tungro": 1088,
+    "brown_spot": 965,
+    "downy_mildew": 620,
+    "bacterial_leaf_blight": 479,
+    "bacterial_leaf_streak": 380,
+    "bacterial_panicle_blight": 337
+  },
+  "kept_before_dedup": {
+    "bacterial_leaf_blight": 479,
+    "blast": 1738,
+    "brown_spot": 965,
+    "healthy": 1764
+  },
+  "rejected_quality": {},
+  "removed_duplicates": 289,
+  "removed_cross_class_collisions": 0,
+  "total_clean_images": 4657,
+  "num_near_duplicate_groups": 3709,
+  "split_counts": {
+    "train": {
+      "bacterial_leaf_blight": 313,
+      "blast": 1137,
+      "brown_spot": 622,
+      "healthy": 1185
+    },
+    "val": {
+      "bacterial_leaf_blight": 68,
+      "blast": 244,
+      "brown_spot": 134,
+      "healthy": 254
+    },
+    "test": {
+      "bacterial_leaf_blight": 68,
+      "blast": 244,
+      "brown_spot": 134,
+      "healthy": 254
+    }
+  },
+  "blur_threshold_laplacian": 25.0,
+  "min_dim": 96,
+  "save_max_dim": 320,
+  "seed": 42
+}

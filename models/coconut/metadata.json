@@ -1,0 +1,89 @@
+{
+  "crop": "coconut",
+  "display_name": "Coconut",
+  "dataset_source": "Coconut Tree Disease Dataset (Patil et al. / Mendeley 10.17632/gh56wbsnj5.1 via Hugging Face AgML mirror: Project-AgML/coconut_tree_disease_classification)",
+  "backbone": "mobilenet_v3_large",
+  "img_size": 224,
+  "classes": [
+    "bud_root_dropping",
+    "bud_rot",
+    "gray_leaf_spot",
+    "leaf_rot",
+    "stem_bleeding"
+  ],
+  "display_labels": {
+    "bud_root_dropping": "Bud Root Dropping",
+    "bud_rot": "Bud Rot",
+    "gray_leaf_spot": "Gray Leaf Spot",
+    "leaf_rot": "Leaf Rot",
+    "stem_bleeding": "Stem Bleeding"
+  },
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "confidence_threshold": 0.7,
+  "onnx_available": true,
+  "best_epoch": 8,
+  "best_val_macro_recall": 1.0,
+  "best_val_loss": 0.109,
+  "train_time_seconds": 678.4,
+  "train_count": 3413,
+  "val_count": 734,
+  "test_count": 733,
+  "test_accuracy": 0.9986,
+  "macro_precision": 0.999,
+  "macro_recall": 0.9993,
+  "per_class_metrics": {
+    "bud_root_dropping": {
+      "display_label": "Bud Root Dropping",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 54,
+      "meets_85_recall_target": true
+    },
+    "bud_rot": {
+      "display_label": "Bud Rot",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 64,
+      "meets_85_recall_target": true
+    },
+    "gray_leaf_spot": {
+      "display_label": "Gray Leaf Spot",
+      "precision": 1.0,
+      "recall": 0.9965,
+      "f1": 0.9982,
+      "support": 286,
+      "meets_85_recall_target": true
+    },
+    "leaf_rot": {
+      "display_label": "Leaf Rot",
+      "precision": 0.9952,
+      "recall": 1.0,
+      "f1": 0.9976,
+      "support": 208,
+      "meets_85_recall_target": true
+    },
+    "stem_bleeding": {
+      "display_label": "Stem Bleeding",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 121,
+      "meets_85_recall_target": true
+    }
+  },
+  "all_classes_meet_85_recall_target": true,
+  "latency": {
+    "onnx_cpu_ms_median": 3.5
+  }
+}
